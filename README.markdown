@@ -1,4 +1,4 @@
-Tetris with Python and Tkinter
+Changed Tetris Readme
 ==============================
 
 An excuse to learn Tkinter.
